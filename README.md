@@ -1,9 +1,6 @@
-# HdLM
+# HdLM (Hierarchical Decoding Layer by Layer: Uncovering Multiscale Abstraction in Language Models)
 
-## Codes of Paper:
-## Hierarchical Decoding Layer by Layer: Uncovering Multiscale Abstraction in Language Models
- 
-This repository provides tools for hierarchical text classification using HdLM method based Llama3-8B, demonstrated with the Web of Science (WoS) dataset. The implementation supports easy adaptation to other datasets like ESC and DBPedia.
+This repository provides codes of HdLM for hierarchical classification and generation tasks based Llama3-8B, demonstrating the experiment on the Web of Science (WoS) and ESConv datasets. The implementation supports easy transfer to other datasets like DBPedia, EmpatheticDialogues, and AQuA.
 
 ## 📂 For WoS Dataset
 
