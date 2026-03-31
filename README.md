@@ -1,4 +1,7 @@
-# HdLM: Making Language Model a Hierarchical Classifier and Generator
+# HdLM
+
+## Codes of Paper:
+## Hierarchical Decoding Layer by Layer: Uncovering Multiscale Abstraction in Language Models
  
 This repository provides tools for hierarchical text classification using HdLM method based Llama3-8B, demonstrated with the Web of Science (WoS) dataset. The implementation supports easy adaptation to other datasets like ESC and DBPedia.
 
